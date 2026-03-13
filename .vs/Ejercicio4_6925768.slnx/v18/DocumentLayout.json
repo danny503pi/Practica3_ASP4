@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\arcides gang\\practica 3\\asp.net\\ejercicio4_6925768\\ejercicio4_6925768\\createarray.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|solutionrelative:ejercicio4_6925768\\createarray.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\ejercicio4_6925768\\createarray.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|solutionrelative:ejercicio4_6925768\\createarray.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\ejercicio4_6925768\\categoryusearraysessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|solutionrelative:ejercicio4_6925768\\categoryusearraysessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\ejercicio4_6925768\\categoryusearraysessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3ABD1798-B89C-4860-9953-6077E2D508E5}|Ejercicio4_6925768\\Ejercicio4_6925768.csproj|solutionrelative:ejercicio4_6925768\\categoryusearraysessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryUseArraySessionVariables.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx.cs",
+              "RelativeToolTip": "Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T02:41:55.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryUseArraySessionVariables.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx",
+              "RelativeDocumentMoniker": "Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx",
+              "RelativeToolTip": "Ejercicio4_6925768\\CategoryUseArraySessionVariables.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-13T02:37:19.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateArray.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CreateArray.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio4_6925768\\CreateArray.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CreateArray.aspx.cs",
+              "RelativeToolTip": "Ejercicio4_6925768\\CreateArray.aspx.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T02:34:34.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateArray.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CreateArray.aspx",
+              "RelativeDocumentMoniker": "Ejercicio4_6925768\\CreateArray.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio4_6925768\\Ejercicio4_6925768\\CreateArray.aspx",
+              "RelativeToolTip": "Ejercicio4_6925768\\CreateArray.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-13T02:32:46.307Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
